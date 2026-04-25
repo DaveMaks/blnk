@@ -544,8 +544,8 @@ func getBalanceSchema() *api.CollectionSchema {
 	facet := true
 	sortBy := "created_at"
 	enableNested := true
-	identityId := "identities.identity_id"
-	ledgerId := "ledgers.ledger_id"
+	identityId := "identities.id"
+	ledgerId := "ledgers.id"
 	return &api.CollectionSchema{
 		Name: "balances",
 		Fields: []api.Field{
@@ -576,8 +576,8 @@ func getTransactionSchema() *api.CollectionSchema {
 	facet := true
 	sortBy := "created_at"
 	enableNested := true
-	sourceId := "balances.balance_id"
-	destinationId := "balances.balance_id"
+	sourceId := "balances.id"
+	destinationId := "balances.id"
 	return &api.CollectionSchema{
 		Name: "transactions",
 		Fields: []api.Field{
